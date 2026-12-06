@@ -1,0 +1,6 @@
+venv/
+.venv/
+
+.vscode/
+data/*.csv
+output/*.csv
